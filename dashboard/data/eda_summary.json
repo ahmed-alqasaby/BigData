@@ -1,0 +1,8 @@
+{
+  "n_ratings": 5976479,
+  "n_users": 53424,
+  "n_books": 10000,
+  "sparsity": 0.988813,
+  "train_rows": 4802569,
+  "test_rows": 1173910
+}
