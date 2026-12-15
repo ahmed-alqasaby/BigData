@@ -1,0 +1,8 @@
+check,passed,value
+train + test == clean ratings,True,"5,976,479"
+"no (user, book) pair in both",True,0
+every test user is in train,True,0
+test books unseen in train (cold items),True,0
+users with a test set,True,"53,424 / 53,424"
+per-user test share (min / max),True,0.158 / 0.200
+mean rating train / test,True,3.920 / 3.919

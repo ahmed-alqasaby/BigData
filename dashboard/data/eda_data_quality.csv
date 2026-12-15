@@ -1,0 +1,7 @@
+step,rows
+raw rows,5976479
+  - rows with a null field,0
+  - rating outside 1-5,0
+"  - duplicate (user, book) rows",0
+  - ratings of unknown book_id,0
+clean ratings,5976479

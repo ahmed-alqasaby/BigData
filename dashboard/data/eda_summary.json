@@ -4,5 +4,18 @@
   "n_books": 10000,
   "sparsity": 0.988813,
   "train_rows": 4802569,
-  "test_rows": 1173910
+  "test_rows": 1173910,
+  "mean_rating": 3.9199,
+  "rating_std": 0.9911,
+  "positive_share_4_5": 0.6897,
+  "median_ratings_per_user": 111,
+  "median_ratings_per_book": 248,
+  "popularity_gini": 0.6127,
+  "top10pct_books_rating_share": 0.532,
+  "user_mean_rating_sd": 0.4495,
+  "shelf_tag_share_removed": 0.7933,
+  "test_books_unseen_in_train": 0,
+  "sample_users": 997,
+  "seed": 42,
+  "split_fingerprint": "227d97b7ae144928"
 }
