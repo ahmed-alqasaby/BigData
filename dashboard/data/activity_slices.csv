@@ -1,0 +1,13 @@
+segment,model,ndcg@10,recall@10
+Light (<= 77 train ratings),Popularity Baseline,0.0651,0.05
+Light (<= 77 train ratings),Item-Based CF,0.2929,0.2062
+Light (<= 77 train ratings),Spark ALS,0.0128,0.0122
+Light (<= 77 train ratings),Content-Based TF-IDF,0.151,0.1105
+Medium (78-102),Popularity Baseline,0.0889,0.0522
+Medium (78-102),Item-Based CF,0.3266,0.1827
+Medium (78-102),Spark ALS,0.0103,0.0079
+Medium (78-102),Content-Based TF-IDF,0.1561,0.0895
+Heavy (>= 103 train ratings),Popularity Baseline,0.11,0.0529
+Heavy (>= 103 train ratings),Item-Based CF,0.3452,0.1584
+Heavy (>= 103 train ratings),Spark ALS,0.0091,0.0058
+Heavy (>= 103 train ratings),Content-Based TF-IDF,0.1473,0.07

@@ -8,8 +8,8 @@ from pathlib import Path
 
 NOTEBOOKS = [
     "notebooks/01_data_ingestion_eda_split.ipynb",
-    "notebooks/02_model_popularity_baseline.ipynb",
-    "notebooks/03_model_collaborative_filtering.ipynb",
+    "notebooks/02-model-popularity-baseline.ipynb",
+    "notebooks/03-model-collaborative-filtering.ipynb",
     "notebooks/04_model_als_matrix_factorization.ipynb",
     "notebooks/05_model_content_based.ipynb",
     "notebooks/06_evaluation_scalability_dashboard_export.ipynb",

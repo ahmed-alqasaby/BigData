@@ -1,0 +1,7 @@
+rank,regParam,nonnegative,val_rmse,fit_seconds
+16,0.05,True,0.8281,15.71
+32,0.05,True,0.8275,16.71
+32,0.1,True,0.8248,14.75
+64,0.1,True,0.8218,51.13
+32,0.1,False,0.8166,9.59
+64,0.1,False,0.8182,29.96

@@ -1,0 +1,5 @@
+model,rmse,mae,precision@10,recall@10,ndcg@10,catalog_coverage
+Popularity Baseline,0.9593,0.7602,0.077,0.0518,0.0881,0.0041
+Item-Based CF,0.8531,0.6082,0.2682,0.1826,0.3226,0.6005
+Spark ALS,0.8133,0.6446,0.0107,0.0085,0.0106,0.3488
+Content-Based TF-IDF,0.8783,0.6877,0.13,0.09,0.1525,0.7026

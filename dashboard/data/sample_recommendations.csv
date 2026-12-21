@@ -1,0 +1,1001 @@
+model,user_id,rank,book_id,title,authors,score
+Popularity Baseline,1,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,1,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,1,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,1,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,1,5,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,1,6,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,1,7,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,1,8,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,1,9,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,1,10,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,2,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,2,2,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,2,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,2,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,2,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,2,6,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,2,7,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,2,8,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",12319.0
+Popularity Baseline,2,9,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",12150.0
+Popularity Baseline,2,10,13,1984,"George Orwell, Erich Fromm, Celâl Üster",11838.0
+Popularity Baseline,3,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,3,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,3,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,3,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,3,5,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,3,6,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,3,7,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,3,8,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,3,9,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,3,10,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,4,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,4,2,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,4,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,4,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,4,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,4,6,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,4,7,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",12150.0
+Popularity Baseline,4,8,13,1984,"George Orwell, Erich Fromm, Celâl Üster",11838.0
+Popularity Baseline,4,9,16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",11543.0
+Popularity Baseline,4,10,9,"Angels & Demons  (Robert Langdon, #1)",Dan Brown,10806.0
+Popularity Baseline,5,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,5,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,5,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,5,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,5,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,5,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,5,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,5,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,5,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,5,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,6,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,6,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,6,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,6,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,6,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,6,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,6,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,6,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,6,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,6,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,7,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,7,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,7,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,7,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,7,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,7,6,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,7,7,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,7,8,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,7,9,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,7,10,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,8,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,8,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,8,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,8,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,8,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,8,6,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,8,7,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,8,8,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,8,9,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,8,10,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,9,1,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,9,2,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,9,3,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",12150.0
+Popularity Baseline,9,4,8,The Catcher in the Rye,J.D. Salinger,11602.0
+Popularity Baseline,9,5,37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,10491.0
+Popularity Baseline,9,6,26,"The Da Vinci Code (Robert Langdon, #2)",Dan Brown,10487.0
+Popularity Baseline,9,7,31,The Help,Kathryn Stockett,10200.0
+Popularity Baseline,9,8,19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,9993.0
+Popularity Baseline,9,9,15,The Diary of a Young Girl,"Anne Frank, Eleanor Roosevelt, B.M. Mooyaart-Doubleday",9690.0
+Popularity Baseline,9,10,32,Of Mice and Men,John Steinbeck,9593.0
+Popularity Baseline,10,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,10,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,10,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,10,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,10,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,10,6,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,10,7,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,10,8,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,10,9,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,10,10,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,11,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,11,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,11,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,11,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,11,5,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,11,6,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,11,7,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,11,8,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,11,9,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,11,10,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,12,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,12,2,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,12,3,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,12,4,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,12,5,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,12,6,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,12,7,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,12,8,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,12,9,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",12319.0
+Popularity Baseline,12,10,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",12150.0
+Popularity Baseline,13,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,13,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,13,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,13,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,13,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,13,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,13,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,13,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,13,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,13,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,14,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,14,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,14,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,14,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,14,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,14,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,14,7,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,14,8,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,14,9,13,1984,"George Orwell, Erich Fromm, Celâl Üster",11838.0
+Popularity Baseline,14,10,8,The Catcher in the Rye,J.D. Salinger,11602.0
+Popularity Baseline,15,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,15,2,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,15,3,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,15,4,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,15,5,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,15,6,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,15,7,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,15,8,16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",11543.0
+Popularity Baseline,15,9,28,Lord of the Flies,William Golding,10837.0
+Popularity Baseline,15,10,37,"The Lion, the Witch, and the Wardrobe (Chronicles of Narnia, #1)",C.S. Lewis,10491.0
+Popularity Baseline,16,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,16,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,16,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,16,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,16,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,16,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,16,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,16,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,16,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,16,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,17,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,17,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,17,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,17,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,17,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,17,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,17,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,17,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,17,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,17,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,18,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,18,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,18,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,18,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,18,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,18,6,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,18,7,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,18,8,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,18,9,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,18,10,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",12319.0
+Popularity Baseline,19,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,19,2,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,19,3,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,19,4,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,19,5,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,19,6,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,19,7,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",12319.0
+Popularity Baseline,19,8,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",12150.0
+Popularity Baseline,19,9,13,1984,"George Orwell, Erich Fromm, Celâl Üster",11838.0
+Popularity Baseline,19,10,16,"The Girl with the Dragon Tattoo (Millennium, #1)","Stieg Larsson, Reg Keeland",11543.0
+Popularity Baseline,20,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,20,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,20,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,20,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,20,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,20,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,20,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,20,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,20,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,20,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,21,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,21,2,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,21,3,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,21,4,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,21,5,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,21,6,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,21,7,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,21,8,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,21,9,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",12319.0
+Popularity Baseline,21,10,13,1984,"George Orwell, Erich Fromm, Celâl Üster",11838.0
+Popularity Baseline,22,1,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,22,2,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,22,3,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,22,4,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,22,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,22,6,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,22,7,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,22,8,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,22,9,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",12453.0
+Popularity Baseline,22,10,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,23,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,23,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,23,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,23,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,23,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,23,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,23,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,23,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,23,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,23,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,24,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,24,2,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,24,3,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,24,4,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,24,5,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,24,6,7,The Hobbit,J.R.R. Tolkien,12517.0
+Popularity Baseline,24,7,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",12330.0
+Popularity Baseline,24,8,13,1984,"George Orwell, Erich Fromm, Celâl Üster",11838.0
+Popularity Baseline,24,9,14,Animal Farm,George Orwell,11587.0
+Popularity Baseline,24,10,28,Lord of the Flies,William Golding,10837.0
+Popularity Baseline,25,1,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,18343.0
+Popularity Baseline,25,2,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",17555.0
+Popularity Baseline,25,3,4,To Kill a Mockingbird,Harper Lee,15299.0
+Popularity Baseline,25,4,3,"Twilight (Twilight, #1)",Stephenie Meyer,13550.0
+Popularity Baseline,25,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,13373.0
+Popularity Baseline,25,6,5,The Great Gatsby,F. Scott Fitzgerald,13338.0
+Popularity Baseline,25,7,20,"Mockingjay (The Hunger Games, #3)",Suzanne Collins,12857.0
+Popularity Baseline,25,8,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",12627.0
+Popularity Baseline,25,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12562.0
+Popularity Baseline,25,10,7,The Hobbit,J.R.R. Tolkien,12517.0
+Item-Based CF,1,1,3722,"The Story of the Lost Child (The Neapolitan Novels, #4)","Elena Ferrante, Ann Goldstein",4.8411
+Item-Based CF,1,2,47,The Book Thief,Markus Zusak,3.9837
+Item-Based CF,1,3,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,3.7545
+Item-Based CF,1,4,291,Cutting for Stone,Abraham Verghese,3.5585
+Item-Based CF,1,5,267,The Nightingale,Kristin Hannah,3.3678
+Item-Based CF,1,6,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,3.2103
+Item-Based CF,1,7,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.0316
+Item-Based CF,1,8,1187,My Brilliant Friend (The Neapolitan Novels #1),"Elena Ferrante, Ann Goldstein",2.9426
+Item-Based CF,1,9,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",2.7496
+Item-Based CF,1,10,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",2.4634
+Item-Based CF,2,1,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",10.0777
+Item-Based CF,2,2,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",9.5419
+Item-Based CF,2,3,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",9.5346
+Item-Based CF,2,4,4,To Kill a Mockingbird,Harper Lee,3.6318
+Item-Based CF,2,5,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,3.5241
+Item-Based CF,2,6,31,The Help,Kathryn Stockett,3.2614
+Item-Based CF,2,7,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,3.0851
+Item-Based CF,2,8,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,2.6068
+Item-Based CF,2,9,11,The Kite Runner,Khaled Hosseini,2.2841
+Item-Based CF,2,10,47,The Book Thief,Markus Zusak,2.2342
+Item-Based CF,3,1,9714,The River Why,David James Duncan,0.4995
+Item-Based CF,3,2,1136,Let the Great World Spin,Colum McCann,0.1603
+Item-Based CF,3,3,225,East of Eden,John Steinbeck,0.1311
+Item-Based CF,3,4,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,0.1299
+Item-Based CF,3,5,5627,A River Runs Through It and Other Stories,Norman Maclean,0.1289
+Item-Based CF,3,6,3692,Crossing to Safety,Wallace Stegner,0.1124
+Item-Based CF,3,7,1106,The Great Divorce,C.S. Lewis,0.106
+Item-Based CF,3,8,1154,Moneyball: The Art of Winning an Unfair Game,Michael   Lewis,0.0996
+Item-Based CF,3,9,757,Lonesome Dove,Larry McMurtry,0.0958
+Item-Based CF,3,10,5804,Sometimes a Great Notion,Ken Kesey,0.0899
+Item-Based CF,4,1,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",15.6655
+Item-Based CF,4,2,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",12.3573
+Item-Based CF,4,3,4,To Kill a Mockingbird,Harper Lee,8.1223
+Item-Based CF,4,4,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,6.0061
+Item-Based CF,4,5,31,The Help,Kathryn Stockett,5.3325
+Item-Based CF,4,6,50,Where the Sidewalk Ends,Shel Silverstein,4.1184
+Item-Based CF,4,7,13,1984,"George Orwell, Erich Fromm, Celâl Üster",4.0116
+Item-Based CF,4,8,47,The Book Thief,Markus Zusak,4.0035
+Item-Based CF,4,9,184,Matilda,"Roald Dahl, Quentin Blake",3.9686
+Item-Based CF,4,10,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,3.8382
+Item-Based CF,5,1,7435,"Fifth Grave Past the Light (Charley Davidson, #5)",Darynda Jones,5.4872
+Item-Based CF,5,2,9052,"Sixth Grave on the Edge (Charley Davidson, #6)",Darynda Jones,4.3866
+Item-Based CF,5,3,2803,"First Grave on the Right (Charley Davidson, #1)",Darynda Jones,3.0347
+Item-Based CF,5,4,4305,"Night Broken (Mercy Thompson, #8)",Patricia Briggs,2.6078
+Item-Based CF,5,5,5289,"Police (Harry Hole, #10)","Jo Nesbø, Don Bartlett",2.5923
+Item-Based CF,5,6,5654,"Criminal (Will Trent, #6)",Karin Slaughter,2.4931
+Item-Based CF,5,7,1962,"Silver Borne (Mercy Thompson, #5)",Patricia Briggs,2.4322
+Item-Based CF,5,8,4380,"Fractured (Will Trent, #2)",Karin Slaughter,2.4287
+Item-Based CF,5,9,2614,"River Marked (Mercy Thompson, #6)",Patricia Briggs,2.4196
+Item-Based CF,5,10,6826,"Moonlight Mile (Kenzie & Gennaro,#6)",Dennis Lehane,2.3779
+Item-Based CF,6,1,490,"Maus I: A Survivor's Tale: My Father Bleeds History (Maus, #1)",Art Spiegelman,2.287
+Item-Based CF,6,2,1460,In a Sunburned Country,Bill Bryson,1.9285
+Item-Based CF,6,3,1710,At Home: A Short History of Private Life,Bill Bryson,1.8565
+Item-Based CF,6,4,316,A Walk in the Woods,Bill Bryson,1.8365
+Item-Based CF,6,5,4,To Kill a Mockingbird,Harper Lee,1.517
+Item-Based CF,6,6,1303,"The Road Less Traveled: A New Psychology of Love, Traditional Values, and Spiritual Growth",M. Scott Peck,1.5083
+Item-Based CF,6,7,94,One Hundred Years of Solitude,"Gabriel García Márquez, Gregory Rabassa",1.4484
+Item-Based CF,6,8,550,The Omnivore's Dilemma: A Natural History of Four Meals,Michael Pollan,1.4428
+Item-Based CF,6,9,2250,The Life and Times of the Thunderbolt Kid,Bill Bryson,1.3228
+Item-Based CF,6,10,297,Cat's Cradle,Kurt Vonnegut Jr.,1.2861
+Item-Based CF,7,1,9092,"Death Note, Vol. 6: Give-and-Take (Death Note, #6)","Tsugumi Ohba, Takeshi Obata",4.7971
+Item-Based CF,7,2,8321,"Death Note, Vol. 5: Whiteout (Death Note, #5)","Tsugumi Ohba, Takeshi Obata",4.3582
+Item-Based CF,7,3,8567,"Death Note, Vol. 7: Zero (Death Note, #7)","Tsugumi Ohba, Takeshi Obata",4.2397
+Item-Based CF,7,4,9626,"Transmetropolitan, Vol. 4: The New Scum (Transmetropolitan, #4)","Warren Ellis, Darick Robertson, Rodney Ramos, Keith Akin",3.85
+Item-Based CF,7,5,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",3.849
+Item-Based CF,7,6,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",3.8278
+Item-Based CF,7,7,14,Animal Farm,George Orwell,3.7478
+Item-Based CF,7,8,70,"Ender's Game (Ender's Saga, #1)",Orson Scott Card,3.7007
+Item-Based CF,7,9,5714,Redemption Ark,Alastair Reynolds,3.5332
+Item-Based CF,7,10,949,"The Fires of Heaven (Wheel of Time, #5)",Robert Jordan,3.4759
+Item-Based CF,8,1,3061,The Problem of Pain,C.S. Lewis,2.2747
+Item-Based CF,8,2,213,The Metamorphosis,"Franz Kafka, Stanley Corngold",2.2136
+Item-Based CF,8,3,138,The Scarlet Letter,"Nathaniel Hawthorne, Thomas E. Connolly, Nina Baym",2.1562
+Item-Based CF,8,4,1106,The Great Divorce,C.S. Lewis,2.0383
+Item-Based CF,8,5,485,The Brothers Karamazov,"Fyodor Dostoyevsky, Richard Pevear, Larissa Volokhonsky",2.02
+Item-Based CF,8,6,32,Of Mice and Men,John Steinbeck,1.8824
+Item-Based CF,8,7,48,Fahrenheit 451,Ray Bradbury,1.8018
+Item-Based CF,8,8,65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.7088
+Item-Based CF,8,9,2794,The Four Loves,C.S. Lewis,1.6704
+Item-Based CF,8,10,58,The Adventures of Huckleberry Finn,"Mark Twain, John Seelye, Guy Cardwell",1.6295
+Item-Based CF,9,1,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",8.0195
+Item-Based CF,9,2,4,To Kill a Mockingbird,Harper Lee,3.2246
+Item-Based CF,9,3,534,When You Are Engulfed in Flames,David Sedaris,2.8606
+Item-Based CF,9,4,31,The Help,Kathryn Stockett,2.714
+Item-Based CF,9,5,8,The Catcher in the Rye,J.D. Salinger,2.5053
+Item-Based CF,9,6,2579,SantaLand Diaries,David Sedaris,2.2132
+Item-Based CF,9,7,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,2.191
+Item-Based CF,9,8,47,The Book Thief,Markus Zusak,2.0782
+Item-Based CF,9,9,39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,2.0489
+Item-Based CF,9,10,230,Persuasion,"Jane Austen, James Kinsley, Deidre Shauna Lynch",2.0067
+Item-Based CF,10,1,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",5.3292
+Item-Based CF,10,2,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",4.878
+Item-Based CF,10,3,18,"Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)","J.K. Rowling, Mary GrandPré, Rufus Beck",4.7142
+Item-Based CF,10,4,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",4.3328
+Item-Based CF,10,5,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",4.2273
+Item-Based CF,10,6,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,3.2735
+Item-Based CF,10,7,66,Gone with the Wind,Margaret Mitchell,2.9266
+Item-Based CF,10,8,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,2.7883
+Item-Based CF,10,9,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",2.7412
+Item-Based CF,10,10,161,"The Return of the King (The Lord of the Rings, #3)",J.R.R. Tolkien,2.4831
+Item-Based CF,11,1,67,A Thousand Splendid Suns,Khaled Hosseini,3.9073
+Item-Based CF,11,2,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,2.9799
+Item-Based CF,11,3,50,Where the Sidewalk Ends,Shel Silverstein,2.4562
+Item-Based CF,11,4,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,2.2219
+Item-Based CF,11,5,143,All the Light We Cannot See,Anthony Doerr,2.1379
+Item-Based CF,11,6,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",1.9389
+Item-Based CF,11,7,66,Gone with the Wind,Margaret Mitchell,1.8281
+Item-Based CF,11,8,33,Memoirs of a Geisha,Arthur Golden,1.7823
+Item-Based CF,11,9,27,"Harry Potter and the Half-Blood Prince (Harry Potter, #6)","J.K. Rowling, Mary GrandPré",1.7508
+Item-Based CF,11,10,265,A Tree Grows in Brooklyn,Betty  Smith,1.6894
+Item-Based CF,12,1,2522,"The Hard Way (Jack Reacher, #10)",Lee Child,6.4805
+Item-Based CF,12,2,2245,"The Enemy (Jack Reacher, #8)",Lee Child,6.3052
+Item-Based CF,12,3,1424,"Die Trying (Jack Reacher, #2)",Lee Child,6.1733
+Item-Based CF,12,4,1617,"Without Fail (Jack Reacher, #6)","Lee Child, Dick Hill",6.0841
+Item-Based CF,12,5,1838,"Worth Dying For (Jack Reacher, #15)",Lee Child,5.929
+Item-Based CF,12,6,1358,"One Shot (Jack Reacher, #9)",Lee Child,5.4152
+Item-Based CF,12,7,2135,"Bad Luck and Trouble (Jack Reacher, #11)",Lee Child,5.0216
+Item-Based CF,12,8,3144,"Nothing to Lose (Jack Reacher, #12)",Lee Child,4.8684
+Item-Based CF,12,9,1876,"The Affair (Jack Reacher, #16)",Lee Child,4.1528
+Item-Based CF,12,10,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",4.139
+Item-Based CF,13,1,67,A Thousand Splendid Suns,Khaled Hosseini,4.1815
+Item-Based CF,13,2,143,All the Light We Cannot See,Anthony Doerr,4.1148
+Item-Based CF,13,3,4247,"Phantom (Harry Hole, #9)","Jo Nesbø, Don Bartlett",3.4505
+Item-Based CF,13,4,4,To Kill a Mockingbird,Harper Lee,3.0028
+Item-Based CF,13,5,437,The Invention of Wings,Sue Monk Kidd,2.5168
+Item-Based CF,13,6,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,2.4791
+Item-Based CF,13,7,459,A Man Called Ove,"Fredrik Backman, Henning Koch",2.3114
+Item-Based CF,13,8,610,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,Daniel James Brown,2.3088
+Item-Based CF,13,9,231,Sarah's Key,Tatiana de Rosnay,2.1686
+Item-Based CF,13,10,81,The Glass Castle,Jeannette Walls,2.1639
+Item-Based CF,14,1,3672,"Y: The Last Man, Vol. 2: Cycles (Y: The Last Man, #2)","Brian K. Vaughan, Pia Guerra, José Marzán Jr.",4.0689
+Item-Based CF,14,2,5173,"Y: The Last Man, Vol. 4: Safeword (Y: The Last Man, #4)","Brian K. Vaughan, Pia Guerra, Goran Parlov, José Marzán Jr.",3.9085
+Item-Based CF,14,3,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",3.7795
+Item-Based CF,14,4,4507,"Y: The Last Man, Vol. 5: Ring of Truth (Y: The Last Man, #5)","Brian K. Vaughan, Pia Guerra, José Marzán Jr.",3.6016
+Item-Based CF,14,5,5181,"Y: The Last Man, Vol. 7: Paper Dolls (Y: The Last Man, #7)","Brian K. Vaughan, Pia Guerra, Goran Sudžuka, José Marzán Jr.",3.4972
+Item-Based CF,14,6,110,"A Clash of Kings  (A Song of Ice and Fire, #2)",George R.R. Martin,3.3074
+Item-Based CF,14,7,2,"Harry Potter and the Sorcerer's Stone (Harry Potter, #1)","J.K. Rowling, Mary GrandPré",3.229
+Item-Based CF,14,8,5586,"Y: The Last Man, Vol. 6: Girl on Girl (Y: The Last Man, #6)","Brian K. Vaughan, Pia Guerra, Goran Sudžuka, José Marzán Jr.",3.2237
+Item-Based CF,14,9,4494,"Y: The Last Man, Vol. 8: Kimono Dragons (Y: The Last Man, #8)","Brian K. Vaughan, Pia Guerra, Goran Sudžuka, José Marzán Jr.",2.9951
+Item-Based CF,14,10,5331,"Y: The Last Man, Vol. 9: Motherland (Y: The Last Man, #9)","Brian K. Vaughan, Pia Guerra, Goran Sudžuka, José Marzán Jr.",2.7984
+Item-Based CF,15,1,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",9.8234
+Item-Based CF,15,2,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",9.1262
+Item-Based CF,15,3,23,"Harry Potter and the Chamber of Secrets (Harry Potter, #2)","J.K. Rowling, Mary GrandPré",8.1366
+Item-Based CF,15,4,52,"Eclipse (Twilight, #3)",Stephenie Meyer,4.7042
+Item-Based CF,15,5,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,4.5966
+Item-Based CF,15,6,56,"Breaking Dawn (Twilight, #4)",Stephenie Meyer,4.0923
+Item-Based CF,15,7,76,Sense and Sensibility,"Jane Austen, Tony Tanner, Ros Ballaster",3.1852
+Item-Based CF,15,8,2604,"Taltos (Lives of the Mayfair Witches, #3)","Anne Rice, Tim Curry",3.1171
+Item-Based CF,15,9,47,The Book Thief,Markus Zusak,3.0636
+Item-Based CF,15,10,11,The Kite Runner,Khaled Hosseini,3.0614
+Item-Based CF,16,1,32,Of Mice and Men,John Steinbeck,2.0524
+Item-Based CF,16,2,13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.9512
+Item-Based CF,16,3,28,Lord of the Flies,William Golding,1.8238
+Item-Based CF,16,4,130,The Old Man and the Sea,Ernest Hemingway,1.5187
+Item-Based CF,16,5,5,The Great Gatsby,F. Scott Fitzgerald,1.491
+Item-Based CF,16,6,395,For Whom the Bell Tolls,Ernest Hemingway,1.3603
+Item-Based CF,16,7,138,The Scarlet Letter,"Nathaniel Hawthorne, Thomas E. Connolly, Nina Baym",1.3557
+Item-Based CF,16,8,4,To Kill a Mockingbird,Harper Lee,1.1877
+Item-Based CF,16,9,50,Where the Sidewalk Ends,Shel Silverstein,1.1788
+Item-Based CF,16,10,65,Slaughterhouse-Five,Kurt Vonnegut Jr.,1.1582
+Item-Based CF,17,1,123,"The Firm (Penguin Readers, Level 5)",John Grisham,3.5541
+Item-Based CF,17,2,2730,"The Cardinal of the Kremlin (Jack Ryan Universe, #5)",Tom Clancy,2.6383
+Item-Based CF,17,3,3533,"The Prodigal Daughter (Kane & Abel, #2)",Jeffrey Archer,1.9594
+Item-Based CF,17,4,1407,The King of Torts,John Grisham,1.9393
+Item-Based CF,17,5,222,"The Bourne Identity (Jason Bourne, #1)",Robert Ludlum,1.9071
+Item-Based CF,17,6,1388,The Last Juror,John Grisham,1.8499
+Item-Based CF,17,7,1733,The Summons,John Grisham,1.7882
+Item-Based CF,17,8,8199,False Impression,Jeffrey Archer,1.727
+Item-Based CF,17,9,92,"Freakonomics: A Rogue Economist Explores the Hidden Side of Everything (Freakonomics, #1)","Steven D. Levitt, Stephen J. Dubner",1.7209
+Item-Based CF,17,10,1301,The Broker,John Grisham,1.6378
+Item-Based CF,18,1,14,Animal Farm,George Orwell,3.0414
+Item-Based CF,18,2,372,Dress Your Family in Corduroy and Denim,David Sedaris,2.9715
+Item-Based CF,18,3,28,Lord of the Flies,William Golding,2.3003
+Item-Based CF,18,4,2098,"God Bless You, Mr. Rosewater",Kurt Vonnegut Jr.,2.2419
+Item-Based CF,18,5,4517,Deadeye Dick,Kurt Vonnegut Jr.,1.9931
+Item-Based CF,18,6,19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,1.9847
+Item-Based CF,18,7,6920,The Indispensable Calvin and Hobbes,Bill Watterson,1.9665
+Item-Based CF,18,8,101,Me Talk Pretty One Day,David Sedaris,1.9433
+Item-Based CF,18,9,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,1.9095
+Item-Based CF,18,10,113,Catch-22,Joseph Heller,1.9092
+Item-Based CF,19,1,155,"The Two Towers (The Lord of the Rings, #2)",J.R.R. Tolkien,3.4562
+Item-Based CF,19,2,19,"The Fellowship of the Ring (The Lord of the Rings, #1)",J.R.R. Tolkien,2.4457
+Item-Based CF,19,3,154,Macbeth,William Shakespeare,2.4007
+Item-Based CF,19,4,79,The Odyssey,"Homer, Robert Fagles, E.V. Rieu, Frédéric Mugler, Bernard Knox",1.7245
+Item-Based CF,19,5,485,The Brothers Karamazov,"Fyodor Dostoyevsky, Richard Pevear, Larissa Volokhonsky",1.7071
+Item-Based CF,19,6,13,1984,"George Orwell, Erich Fromm, Celâl Üster",1.6907
+Item-Based CF,19,7,162,The Stranger,"Albert Camus, Matthew    Ward",1.436
+Item-Based CF,19,8,614,The Trial,"Franz Kafka, Edwin Muir, Willa Muir, Max Brod",1.4277
+Item-Based CF,19,9,32,Of Mice and Men,John Steinbeck,1.3393
+Item-Based CF,19,10,353,Othello,William Shakespeare,1.2768
+Item-Based CF,20,1,2214,"Cat and Mouse (Alex Cross, #4)","James Patterson, Keith David, Anthony Heald",10.3359
+Item-Based CF,20,2,2737,"The Big Bad Wolf  (Alex Cross, #9)",James Patterson,9.5456
+Item-Based CF,20,3,3066,"Four Blind Mice (Alex Cross, #8)",James Patterson,9.4488
+Item-Based CF,20,4,3223,"London Bridges (Alex Cross, #10)",James Patterson,8.7711
+Item-Based CF,20,5,3517,"The 8th Confession (Women's Murder Club, #8)","James Patterson, Maxine Paetro",8.688
+Item-Based CF,20,6,2277,"Cross (Alex Cross, #12)",James Patterson,8.5419
+Item-Based CF,20,7,3622,"The 9th Judgment  (Women's Murder Club, #9)","James Patterson, Maxine Paetro",7.1746
+Item-Based CF,20,8,3801,"10th Anniversary (Women's Murder Club, #10)","James Patterson, Maxine Paetro",6.2103
+Item-Based CF,20,9,4095,Cradle and All,James Patterson,6.2084
+Item-Based CF,20,10,716,The Choice,Nicholas Sparks,4.9385
+Item-Based CF,21,1,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",10.095
+Item-Based CF,21,2,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",9.369
+Item-Based CF,21,3,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,2.8703
+Item-Based CF,21,4,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,2.4771
+Item-Based CF,21,5,17,"Catching Fire (The Hunger Games, #2)",Suzanne Collins,2.2857
+Item-Based CF,21,6,6772,رباعيات خيام,"Omar Khayyám, محمدعلی فروغی, قاسم غنی",2.0277
+Item-Based CF,21,7,31,The Help,Kathryn Stockett,1.8143
+Item-Based CF,21,8,4,To Kill a Mockingbird,Harper Lee,1.5744
+Item-Based CF,21,9,154,Macbeth,William Shakespeare,1.4938
+Item-Based CF,21,10,39,"A Game of Thrones (A Song of Ice and Fire, #1)",George R.R. Martin,1.4894
+Item-Based CF,22,1,1964,"Fool's Errand (Tawny Man, #1)",Robin Hobb,3.9153
+Item-Based CF,22,2,2382,"Golden Fool (Tawny Man, #2)",Robin Hobb,3.3836
+Item-Based CF,22,3,1208,Four Past Midnight ,Stephen King,2.9653
+Item-Based CF,22,4,8078,"The Walking Dead, Book Two (The Walking Dead #13-24)","Robert Kirkman, Charlie Adlard",2.9422
+Item-Based CF,22,5,1123,Skeleton Crew,Stephen King,2.6743
+Item-Based CF,22,6,818,Dreamcatcher,"Stephen King, William Olivier Desmond",2.5147
+Item-Based CF,22,7,2979,Just After Sunset,Stephen King,2.4508
+Item-Based CF,22,8,2155,From a Buick 8,Stephen King,2.4399
+Item-Based CF,22,9,307,"The Wise Man's Fear (The Kingkiller Chronicle, #2)",Patrick Rothfuss,2.3103
+Item-Based CF,22,10,944,Desperation,Stephen King,2.206
+Item-Based CF,23,1,5797,You Belong To Me,Mary Higgins Clark,2.5409
+Item-Based CF,23,2,8830,A Cry In The Night,Mary Higgins Clark,2.2434
+Item-Based CF,23,3,9068,Moonlight Becomes You,Mary Higgins Clark,2.0929
+Item-Based CF,23,4,31,The Help,Kathryn Stockett,1.9905
+Item-Based CF,23,5,11,The Kite Runner,Khaled Hosseini,1.9868
+Item-Based CF,23,6,143,All the Light We Cannot See,Anthony Doerr,1.9472
+Item-Based CF,23,7,6742,On the Street Where You Live,Mary Higgins Clark,1.8188
+Item-Based CF,23,8,9000,Pretend You Don't See Her,Mary Higgins Clark,1.7496
+Item-Based CF,23,9,4,To Kill a Mockingbird,Harper Lee,1.7479
+Item-Based CF,23,10,5077,All Around the Town,Mary Higgins Clark,1.6574
+Item-Based CF,24,1,21,"Harry Potter and the Order of the Phoenix (Harry Potter, #5)","J.K. Rowling, Mary GrandPré",6.7666
+Item-Based CF,24,2,31,The Help,Kathryn Stockett,3.4615
+Item-Based CF,24,3,67,A Thousand Splendid Suns,Khaled Hosseini,3.1214
+Item-Based CF,24,4,1,"The Hunger Games (The Hunger Games, #1)",Suzanne Collins,2.8195
+Item-Based CF,24,5,10,Pride and Prejudice,Jane Austen,2.6788
+Item-Based CF,24,6,47,The Book Thief,Markus Zusak,2.4481
+Item-Based CF,24,7,87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",2.2268
+Item-Based CF,24,8,709,Nine Stories,J.D. Salinger,2.1532
+Item-Based CF,24,9,144,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Laura Hillenbrand,1.9137
+Item-Based CF,24,10,8220,Colonel Roosevelt,Edmund Morris,1.7906
+Item-Based CF,25,1,6772,رباعيات خيام,"Omar Khayyám, محمدعلی فروغی, قاسم غنی",3.1905
+Item-Based CF,25,2,14,Animal Farm,George Orwell,2.3681
+Item-Based CF,25,3,85,The Giving Tree,Shel Silverstein,2.2302
+Item-Based CF,25,4,297,Cat's Cradle,Kurt Vonnegut Jr.,2.1958
+Item-Based CF,25,5,483,Franny and Zooey,J.D. Salinger,2.16
+Item-Based CF,25,6,4862,The Missing Piece,Shel Silverstein,1.9939
+Item-Based CF,25,7,55,Brave New World,Aldous Huxley,1.5254
+Item-Based CF,25,8,8949,"Paradiso (The Divine Comedy, #3)","Dante Alighieri, Dorothy L. Sayers, Barbara Reynolds",1.4965
+Item-Based CF,25,9,4,To Kill a Mockingbird,Harper Lee,1.4659
+Item-Based CF,25,10,5,The Great Gatsby,F. Scott Fitzgerald,1.4208
+Spark ALS,1,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.4789
+Spark ALS,1,2,8548,This is Not My Hat,Jon Klassen,4.4774
+Spark ALS,1,3,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.4734
+Spark ALS,1,4,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.3619
+Spark ALS,1,5,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.3576
+Spark ALS,1,6,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.3453
+Spark ALS,1,7,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,4.319
+Spark ALS,1,8,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,4.3145
+Spark ALS,1,9,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.3042
+Spark ALS,1,10,4483,It's a Magical World: A Calvin and Hobbes Collection,Bill Watterson,4.3016
+Spark ALS,2,1,3628,The Complete Calvin and Hobbes,Bill Watterson,5.4445
+Spark ALS,2,2,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,5.3939
+Spark ALS,2,3,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,5.39
+Spark ALS,2,4,6920,The Indispensable Calvin and Hobbes,Bill Watterson,5.3846
+Spark ALS,2,5,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,5.3485
+Spark ALS,2,6,8978,The Revenge of the Baby-Sat,Bill Watterson,5.3432
+Spark ALS,2,7,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,5.3386
+Spark ALS,2,8,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,5.312
+Spark ALS,2,9,8946,The Divan,Hafez,5.3058
+Spark ALS,2,10,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,Bill Watterson,5.2913
+Spark ALS,3,1,2236,Holy Bible: New International Version,Anonymous,2.3653
+Spark ALS,3,2,9219,The Hole in Our Gospel: What does God expect of Us? The Answer that Changed my Life and Might Just Change the World,Richard Stearns,2.266
+Spark ALS,3,3,131,The Grapes of Wrath,John Steinbeck,2.2394
+Spark ALS,3,4,6785,Anne Frank : The Biography,"Melissa Müller, Rita Kimber, Robert Kimber",2.2323
+Spark ALS,3,5,464,Holy Bible: King James Version,Anonymous,2.2252
+Spark ALS,3,6,9182,Justice: What's the Right Thing to Do?,Michael J. Sandel,2.2194
+Spark ALS,3,7,8928,The Freedom Writers Diary,"Erin Gruwell, Zlata Filipović, The Freedom Writers",2.2075
+Spark ALS,3,8,9534,Become a Better You: 7 Keys to Improving Your Life Every Day,Joel Osteen,2.1947
+Spark ALS,3,9,9479,Manga Classics: Les Misérables,"Stacy King, SunNeko Lee, Crystal S. Chan, Victor Hugo",2.1863
+Spark ALS,3,10,2082,The Qur'an / القرآن الكريم,Anonymous,2.181
+Spark ALS,4,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.6398
+Spark ALS,4,2,4868,Jesus the Christ,James E. Talmage,4.6361
+Spark ALS,4,3,9569,The Hate U Give,Angie Thomas,4.5426
+Spark ALS,4,4,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.5403
+Spark ALS,4,5,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.5282
+Spark ALS,4,6,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.5215
+Spark ALS,4,7,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.5098
+Spark ALS,4,8,8978,The Revenge of the Baby-Sat,Bill Watterson,4.4957
+Spark ALS,4,9,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,4.4941
+Spark ALS,4,10,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,Bill Watterson,4.4898
+Spark ALS,5,1,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.8434
+Spark ALS,5,2,3628,The Complete Calvin and Hobbes,Bill Watterson,4.8423
+Spark ALS,5,3,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,4.7744
+Spark ALS,5,4,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.7544
+Spark ALS,5,5,1788,The Calvin and Hobbes Tenth Anniversary Book,Bill Watterson,4.7457
+Spark ALS,5,6,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.7319
+Spark ALS,5,7,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,Bill Watterson,4.7304
+Spark ALS,5,8,8978,The Revenge of the Baby-Sat,Bill Watterson,4.716
+Spark ALS,5,9,5841,The New Best Recipe,"Cook's Illustrated Magazine, John Burgoyne, Carl Tremblay",4.7085
+Spark ALS,5,10,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.6961
+Spark ALS,6,1,9842,Humans of New York: Stories,Brandon Stanton,5.1426
+Spark ALS,6,2,3628,The Complete Calvin and Hobbes,Bill Watterson,5.1124
+Spark ALS,6,3,8946,The Divan,Hafez,5.1035
+Spark ALS,6,4,7593,"This Is Water: Some Thoughts, Delivered on a Significant Occasion, about Living a Compassionate Life",David Foster Wallace,5.0604
+Spark ALS,6,5,6920,The Indispensable Calvin and Hobbes,Bill Watterson,5.0411
+Spark ALS,6,6,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,5.0094
+Spark ALS,6,7,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,4.9776
+Spark ALS,6,8,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,Bill Watterson,4.9689
+Spark ALS,6,9,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.9689
+Spark ALS,6,10,9182,Justice: What's the Right Thing to Do?,Michael J. Sandel,4.9685
+Spark ALS,7,1,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.8552
+Spark ALS,7,2,3628,The Complete Calvin and Hobbes,Bill Watterson,4.8103
+Spark ALS,7,3,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,4.7805
+Spark ALS,7,4,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.7791
+Spark ALS,7,5,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.7597
+Spark ALS,7,6,8978,The Revenge of the Baby-Sat,Bill Watterson,4.739
+Spark ALS,7,7,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.7235
+Spark ALS,7,8,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,4.714
+Spark ALS,7,9,7264,"Master of the Senate (The Years of Lyndon Johnson, #3)",Robert A. Caro,4.702
+Spark ALS,7,10,4483,It's a Magical World: A Calvin and Hobbes Collection,Bill Watterson,4.6642
+Spark ALS,8,1,8946,The Divan,Hafez,4.2872
+Spark ALS,8,2,9540,In the Penal Colony,Franz Kafka,4.1327
+Spark ALS,8,3,4202,The Savage Detectives,"Roberto Bolaño, Natasha Wimmer",4.0933
+Spark ALS,8,4,4939,The Complete Stories,"Franz Kafka, Nahum N. Glatzer, John Updike, Willa Muir, Edwin Muir, Tania Stern, James Stern, Ernst Kaiser, Eithne Wilkins",4.0908
+Spark ALS,8,5,6772,رباعيات خيام,"Omar Khayyám, محمدعلی فروغی, قاسم غنی",4.0889
+Spark ALS,8,6,7701,Os Maias,"José Maria de Eça de Queirós, Ester de Lemos",4.0762
+Spark ALS,8,7,5754,Collected Fictions,"Jorge Luis Borges, Andrew Hurley",4.0596
+Spark ALS,8,8,3124,Ficciones,"Jorge Luis Borges, Anthony Kerrigan, Anthony Bonner",4.0341
+Spark ALS,8,9,8882,سمفونی مردگان,عباس معروفی,4.0325
+Spark ALS,8,10,485,The Brothers Karamazov,"Fyodor Dostoyevsky, Richard Pevear, Larissa Volokhonsky",4.013
+Spark ALS,9,1,9842,Humans of New York: Stories,Brandon Stanton,4.3928
+Spark ALS,9,2,8946,The Divan,Hafez,4.3662
+Spark ALS,9,3,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.3314
+Spark ALS,9,4,7401,The Brothers K,David James Duncan,4.3282
+Spark ALS,9,5,7440,100 Love Sonnets,"Pablo Neruda, Stephen Tapscott",4.2969
+Spark ALS,9,6,7264,"Master of the Senate (The Years of Lyndon Johnson, #3)",Robert A. Caro,4.2951
+Spark ALS,9,7,9024,Angels in America,Tony Kushner,4.2717
+Spark ALS,9,8,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.2615
+Spark ALS,9,9,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.2478
+Spark ALS,9,10,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.2147
+Spark ALS,10,1,7039,The Brothers Lionheart,"Astrid Lindgren, Ilon Wikland, Jill M. Morgan",4.5439
+Spark ALS,10,2,9842,Humans of New York: Stories,Brandon Stanton,4.5337
+Spark ALS,10,3,3628,The Complete Calvin and Hobbes,Bill Watterson,4.4626
+Spark ALS,10,4,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.4606
+Spark ALS,10,5,3953,The New Jim Crow: Mass Incarceration in the Age of Colorblindness,Michelle Alexander,4.4323
+Spark ALS,10,6,9531,Crush,Richard Siken,4.4212
+Spark ALS,10,7,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.402
+Spark ALS,10,8,9569,The Hate U Give,Angie Thomas,4.3912
+Spark ALS,10,9,8548,This is Not My Hat,Jon Klassen,4.388
+Spark ALS,10,10,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.3816
+Spark ALS,11,1,8946,The Divan,Hafez,4.1699
+Spark ALS,11,2,3628,The Complete Calvin and Hobbes,Bill Watterson,4.1144
+Spark ALS,11,3,8548,This is Not My Hat,Jon Klassen,4.0867
+Spark ALS,11,4,1380,"The Complete Maus (Maus, #1-2)",Art Spiegelman,4.0746
+Spark ALS,11,5,9842,Humans of New York: Stories,Brandon Stanton,4.0708
+Spark ALS,11,6,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.0624
+Spark ALS,11,7,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.0548
+Spark ALS,11,8,779,A Fine Balance,Rohinton Mistry,4.0547
+Spark ALS,11,9,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.0504
+Spark ALS,11,10,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.0499
+Spark ALS,12,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.7388
+Spark ALS,12,2,8548,This is Not My Hat,Jon Klassen,4.7148
+Spark ALS,12,3,1788,The Calvin and Hobbes Tenth Anniversary Book,Bill Watterson,4.6321
+Spark ALS,12,4,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,4.6255
+Spark ALS,12,5,8978,The Revenge of the Baby-Sat,Bill Watterson,4.5969
+Spark ALS,12,6,4483,It's a Magical World: A Calvin and Hobbes Collection,Bill Watterson,4.5873
+Spark ALS,12,7,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,Bill Watterson,4.578
+Spark ALS,12,8,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.578
+Spark ALS,12,9,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.5719
+Spark ALS,12,10,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.5713
+Spark ALS,13,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.9245
+Spark ALS,13,2,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.8548
+Spark ALS,13,3,8946,The Divan,Hafez,4.8204
+Spark ALS,13,4,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.8163
+Spark ALS,13,5,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.8107
+Spark ALS,13,6,6361,There's Treasure Everywhere: A Calvin and Hobbes Collection,Bill Watterson,4.7771
+Spark ALS,13,7,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.777
+Spark ALS,13,8,3282,"A Game of Thrones: The Graphic Novel, Vol. 1","Daniel Abraham, George R.R. Martin, Tommy Patterson",4.7755
+Spark ALS,13,9,1788,The Calvin and Hobbes Tenth Anniversary Book,Bill Watterson,4.7745
+Spark ALS,13,10,8978,The Revenge of the Baby-Sat,Bill Watterson,4.7731
+Spark ALS,14,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.2281
+Spark ALS,14,2,8109,"The Absolute Sandman, Volume One","Neil Gaiman, Mike Dringenberg, Chris Bachalo, Michael Zulli, Kelly Jones, Charles Vess, Colleen Doran, Malcolm Jones III, Steve Parkhouse, Daniel Vozzo, Lee Loughridge, Steve Oliff, Todd Klein, Dave McKean, Sam Kieth",4.2143
+Spark ALS,14,3,7264,"Master of the Senate (The Years of Lyndon Johnson, #3)",Robert A. Caro,4.1603
+Spark ALS,14,4,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.1444
+Spark ALS,14,5,7883,The Sandman: King of Dreams,"Alisa Kwitney, Neil Gaiman",4.1372
+Spark ALS,14,6,9531,Crush,Richard Siken,4.1348
+Spark ALS,14,7,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,4.1191
+Spark ALS,14,8,5202,Asterios Polyp,David Mazzucchelli,4.1085
+Spark ALS,14,9,8978,The Revenge of the Baby-Sat,Bill Watterson,4.1026
+Spark ALS,14,10,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.0949
+Spark ALS,15,1,9842,Humans of New York: Stories,Brandon Stanton,4.9638
+Spark ALS,15,2,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.9126
+Spark ALS,15,3,9569,The Hate U Give,Angie Thomas,4.8707
+Spark ALS,15,4,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.8601
+Spark ALS,15,5,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.8345
+Spark ALS,15,6,7844,India After Gandhi: The History of the World's Largest Democracy,Ramachandra Guha,4.8195
+Spark ALS,15,7,3628,The Complete Calvin and Hobbes,Bill Watterson,4.7991
+Spark ALS,15,8,7947,ESV Study Bible,"Anonymous, Lane T. Dennis, Wayne A. Grudem",4.7952
+Spark ALS,15,9,7593,"This Is Water: Some Thoughts, Delivered on a Significant Occasion, about Living a Compassionate Life",David Foster Wallace,4.7919
+Spark ALS,15,10,3753,"Harry Potter Collection (Harry Potter, #1-6)",J.K. Rowling,4.776
+Spark ALS,16,1,6089,الرحيق المختوم,Safiy al-Rahman al-Mubarakfuri,4.5217
+Spark ALS,16,2,8013,The Book with No Pictures,B.J. Novak,4.4861
+Spark ALS,16,3,7063,Bumi Manusia,Pramoedya Ananta Toer,4.4859
+Spark ALS,16,4,4544,The Lords of Discipline,Pat Conroy,4.4586
+Spark ALS,16,5,3628,The Complete Calvin and Hobbes,Bill Watterson,4.4445
+Spark ALS,16,6,1597,"The Power of One (The Power of One, #1)",Bryce Courtenay,4.4437
+Spark ALS,16,7,9569,The Hate U Give,Angie Thomas,4.4415
+Spark ALS,16,8,5493,Totto-chan: The Little Girl at the Window,"Tetsuko Kuroyanagi, Chihiro Iwasaki, Dorothy Britton",4.4298
+Spark ALS,16,9,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.4241
+Spark ALS,16,10,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.4231
+Spark ALS,17,1,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,5.3126
+Spark ALS,17,2,3628,The Complete Calvin and Hobbes,Bill Watterson,5.3103
+Spark ALS,17,3,6920,The Indispensable Calvin and Hobbes,Bill Watterson,5.3008
+Spark ALS,17,4,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,5.2751
+Spark ALS,17,5,8946,The Divan,Hafez,5.2717
+Spark ALS,17,6,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,5.2503
+Spark ALS,17,7,7264,"Master of the Senate (The Years of Lyndon Johnson, #3)",Robert A. Caro,5.2175
+Spark ALS,17,8,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,5.1943
+Spark ALS,17,9,8978,The Revenge of the Baby-Sat,Bill Watterson,5.1923
+Spark ALS,17,10,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,5.1674
+Spark ALS,18,1,8946,The Divan,Hafez,4.2553
+Spark ALS,18,2,3628,The Complete Calvin and Hobbes,Bill Watterson,4.2488
+Spark ALS,18,3,5754,Collected Fictions,"Jorge Luis Borges, Andrew Hurley",4.1644
+Spark ALS,18,4,8233,The Book of Disquiet,"Fernando Pessoa, Richard Zenith",4.1596
+Spark ALS,18,5,5207,The Days Are Just Packed: A Calvin and Hobbes Collection,Bill Watterson,4.1435
+Spark ALS,18,6,8978,The Revenge of the Baby-Sat,Bill Watterson,4.1422
+Spark ALS,18,7,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.1369
+Spark ALS,18,8,4483,It's a Magical World: A Calvin and Hobbes Collection,Bill Watterson,4.1316
+Spark ALS,18,9,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.1307
+Spark ALS,18,10,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,4.1256
+Spark ALS,19,1,8946,The Divan,Hafez,4.1263
+Spark ALS,19,2,7844,India After Gandhi: The History of the World's Largest Democracy,Ramachandra Guha,3.9339
+Spark ALS,19,3,3628,The Complete Calvin and Hobbes,Bill Watterson,3.8605
+Spark ALS,19,4,3248,The Arrival,Shaun Tan,3.8563
+Spark ALS,19,5,7639,درخت زیبای من,"José Mauro de Vasconcelos, قاسم صنعوی",3.8511
+Spark ALS,19,6,1380,"The Complete Maus (Maus, #1-2)",Art Spiegelman,3.8428
+Spark ALS,19,7,6920,The Indispensable Calvin and Hobbes,Bill Watterson,3.8338
+Spark ALS,19,8,8233,The Book of Disquiet,"Fernando Pessoa, Richard Zenith",3.8309
+Spark ALS,19,9,5754,Collected Fictions,"Jorge Luis Borges, Andrew Hurley",3.8275
+Spark ALS,19,10,3722,"The Story of the Lost Child (The Neapolitan Novels, #4)","Elena Ferrante, Ann Goldstein",3.825
+Spark ALS,20,1,9307,Travel Team,Mike Lupica,4.7934
+Spark ALS,20,2,7947,ESV Study Bible,"Anonymous, Lane T. Dennis, Wayne A. Grudem",4.7886
+Spark ALS,20,3,267,The Nightingale,Kristin Hannah,4.7792
+Spark ALS,20,4,9294,The Auschwitz Escape,Joel C. Rosenberg,4.7695
+Spark ALS,20,5,6963,Believing Christ: The Parable of the Bicycle and Other Good News,Stephen E. Robinson,4.735
+Spark ALS,20,6,8854,Mark of the Lion Trilogy,Francine Rivers,4.7224
+Spark ALS,20,7,9569,The Hate U Give,Angie Thomas,4.7201
+Spark ALS,20,8,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,4.7113
+Spark ALS,20,9,1308,"A Court of Mist and Fury (A Court of Thorns and Roses, #2)",Sarah J. Maas,4.7009
+Spark ALS,20,10,2940,"An Echo in the Darkness (Mark of the Lion, #2)",Francine Rivers,4.6999
+Spark ALS,21,1,5493,Totto-chan: The Little Girl at the Window,"Tetsuko Kuroyanagi, Chihiro Iwasaki, Dorothy Britton",3.8421
+Spark ALS,21,2,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,3.7999
+Spark ALS,21,3,3275,"Harry Potter Boxed Set, Books 1-5 (Harry Potter, #1-5)","J.K. Rowling, Mary GrandPré",3.7898
+Spark ALS,21,4,3753,"Harry Potter Collection (Harry Potter, #1-6)",J.K. Rowling,3.7597
+Spark ALS,21,5,3628,The Complete Calvin and Hobbes,Bill Watterson,3.7405
+Spark ALS,21,6,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",3.7347
+Spark ALS,21,7,4778,The Holy Bible: English Standard Version,Anonymous,3.7251
+Spark ALS,21,8,862,"Words of Radiance (The Stormlight Archive, #2)",Brandon Sanderson,3.717
+Spark ALS,21,9,4868,Jesus the Christ,James E. Talmage,3.705
+Spark ALS,21,10,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,3.701
+Spark ALS,22,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.3508
+Spark ALS,22,2,8946,The Divan,Hafez,4.3395
+Spark ALS,22,3,9208,The Sculptor,Scott McCloud,4.2697
+Spark ALS,22,4,8663,"Locke & Key, Vol. 6: Alpha & Omega","Joe Hill, Gabriel Rodríguez",4.2564
+Spark ALS,22,5,6642,"Locke & Key, Vol. 5: Clockworks","Joe Hill, Gabriel Rodríguez",4.2486
+Spark ALS,22,6,9842,Humans of New York: Stories,Brandon Stanton,4.2336
+Spark ALS,22,7,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.2259
+Spark ALS,22,8,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.2244
+Spark ALS,22,9,3282,"A Game of Thrones: The Graphic Novel, Vol. 1","Daniel Abraham, George R.R. Martin, Tommy Patterson",4.2163
+Spark ALS,22,10,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.21
+Spark ALS,23,1,3628,The Complete Calvin and Hobbes,Bill Watterson,4.2258
+Spark ALS,23,2,9842,Humans of New York: Stories,Brandon Stanton,4.2061
+Spark ALS,23,3,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.1938
+Spark ALS,23,4,7639,درخت زیبای من,"José Mauro de Vasconcelos, قاسم صنعوی",4.1877
+Spark ALS,23,5,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.1871
+Spark ALS,23,6,7844,India After Gandhi: The History of the World's Largest Democracy,Ramachandra Guha,4.175
+Spark ALS,23,7,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.1664
+Spark ALS,23,8,3753,"Harry Potter Collection (Harry Potter, #1-6)",J.K. Rowling,4.1657
+Spark ALS,23,9,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.1643
+Spark ALS,23,10,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.1513
+Spark ALS,24,1,8946,The Divan,Hafez,4.3892
+Spark ALS,24,2,3628,The Complete Calvin and Hobbes,Bill Watterson,4.3852
+Spark ALS,24,3,6920,The Indispensable Calvin and Hobbes,Bill Watterson,4.3742
+Spark ALS,24,4,6590,The Authoritative Calvin and Hobbes: A Calvin and Hobbes Treasury,Bill Watterson,4.3436
+Spark ALS,24,5,3491,Just Mercy: A Story of Justice and Redemption,Bryan Stevenson,4.324
+Spark ALS,24,6,9842,Humans of New York: Stories,Brandon Stanton,4.3182
+Spark ALS,24,7,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.316
+Spark ALS,24,8,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.3003
+Spark ALS,24,9,7593,"This Is Water: Some Thoughts, Delivered on a Significant Occasion, about Living a Compassionate Life",David Foster Wallace,4.2955
+Spark ALS,24,10,780,Calvin and Hobbes,"Bill Watterson, G.B. Trudeau",4.2651
+Spark ALS,25,1,8233,The Book of Disquiet,"Fernando Pessoa, Richard Zenith",5.1046
+Spark ALS,25,2,7264,"Master of the Senate (The Years of Lyndon Johnson, #3)",Robert A. Caro,4.8658
+Spark ALS,25,3,7254,Homicidal Psycho Jungle Cat: A Calvin and Hobbes Collection,Bill Watterson,4.862
+Spark ALS,25,4,5202,Asterios Polyp,David Mazzucchelli,4.8379
+Spark ALS,25,5,3124,Ficciones,"Jorge Luis Borges, Anthony Kerrigan, Anthony Bonner",4.8363
+Spark ALS,25,6,8737,Palestine,"Joe Sacco, Edward Said",4.8356
+Spark ALS,25,7,9566,Attack of the Deranged Mutant Killer Monster Snow Goons,Bill Watterson,4.8111
+Spark ALS,25,8,8978,The Revenge of the Baby-Sat,Bill Watterson,4.7718
+Spark ALS,25,9,6018,"Angels in America, Part One: Millennium Approaches",Tony Kushner,4.7576
+Spark ALS,25,10,5580,The Calvin and Hobbes Lazy Sunday Book,Bill Watterson,4.7521
+Content-Based TF-IDF,1,1,485,The Brothers Karamazov,"Fyodor Dostoyevsky, Richard Pevear, Larissa Volokhonsky",0.3906
+Content-Based TF-IDF,1,2,63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",0.3775
+Content-Based TF-IDF,1,3,71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",0.3617
+Content-Based TF-IDF,1,4,2131,Fathers and Sons,"Ivan Turgenev, George Reavy, Jane Costlow",0.361
+Content-Based TF-IDF,1,5,961,Middlemarch,"George Eliot, Michel Faber",0.3602
+Content-Based TF-IDF,1,6,498,War and Peace,"Leo Tolstoy, Henry Gifford, Aylmer Maude, Louise Maude",0.3599
+Content-Based TF-IDF,1,7,32,Of Mice and Men,John Steinbeck,0.3587
+Content-Based TF-IDF,1,8,1605,Ivanhoe,Walter Scott,0.3556
+Content-Based TF-IDF,1,9,87,Night (The Night Trilogy #1),"Elie Wiesel, Marion Wiesel",0.3529
+Content-Based TF-IDF,1,10,301,Heart of Darkness,Joseph Conrad,0.3499
+Content-Based TF-IDF,2,1,537,The Power of Habit: Why We Do What We Do in Life and Business,Charles Duhigg,0.5112
+Content-Based TF-IDF,2,2,3305,Linchpin: Are You Indispensable?,Seth Godin,0.4768
+Content-Based TF-IDF,2,3,1157,The One Minute Manager,"Kenneth H. Blanchard, Spencer Johnson",0.463
+Content-Based TF-IDF,2,4,9944,Give and Take: A Revolutionary Approach to Success,Adam M. Grant,0.4583
+Content-Based TF-IDF,2,5,6095,Essentialism: The Disciplined Pursuit of Less,Greg McKeown,0.4559
+Content-Based TF-IDF,2,6,5675,Leadership and Self-Deception: Getting Out of the Box,The Arbinger Institute,0.4557
+Content-Based TF-IDF,2,7,3413,First Things First,"Stephen R. Covey, A. Roger Merrill, Rebecca R. Merrill",0.4553
+Content-Based TF-IDF,2,8,3542,Crucial Conversations: Tools for Talking When Stakes Are High,"Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler, Stephen R. Covey",0.4538
+Content-Based TF-IDF,2,9,2442,Winning,"Jack Welch, Suzy Welch",0.4528
+Content-Based TF-IDF,2,10,5873,Principle-Centered Leadership,Stephen R. Covey,0.4507
+Content-Based TF-IDF,3,1,733,Snow Falling on Cedars,David Guterson,0.4943
+Content-Based TF-IDF,3,2,3134,The Orchardist,Amanda Coplin,0.409
+Content-Based TF-IDF,3,3,5992,Ball Four,Jim Bouton,0.3479
+Content-Based TF-IDF,3,4,9095,Shoeless Joe,W.P. Kinsella,0.3153
+Content-Based TF-IDF,3,5,5804,Sometimes a Great Notion,Ken Kesey,0.3117
+Content-Based TF-IDF,3,6,1030,The Art of Fielding,Chad Harbach,0.3074
+Content-Based TF-IDF,3,7,9714,The River Why,David James Duncan,0.2479
+Content-Based TF-IDF,3,8,3300,Calico Joe,John Grisham,0.1957
+Content-Based TF-IDF,3,9,9958,The Pacific,Hugh Ambrose,0.1896
+Content-Based TF-IDF,3,10,8630,Blockade Billy,Stephen King,0.1892
+Content-Based TF-IDF,4,1,5260,"The Pigman (The Pigman, #1)",Paul Zindel,0.5473
+Content-Based TF-IDF,4,2,595,A Separate Peace,John Knowles,0.5126
+Content-Based TF-IDF,4,3,4,To Kill a Mockingbird,Harper Lee,0.5076
+Content-Based TF-IDF,4,4,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.4947
+Content-Based TF-IDF,4,5,90,The Outsiders,S.E. Hinton,0.4828
+Content-Based TF-IDF,4,6,71,Frankenstein,"Mary Wollstonecraft Shelley, Percy Bysshe Shelley, Maurice Hindle",0.4718
+Content-Based TF-IDF,4,7,3886,"The Cay (The Cay, #1)",Theodore Taylor,0.4667
+Content-Based TF-IDF,4,8,4016,Grendel,John Gardner,0.4638
+Content-Based TF-IDF,4,9,138,The Scarlet Letter,"Nathaniel Hawthorne, Thomas E. Connolly, Nina Baym",0.4634
+Content-Based TF-IDF,4,10,289,"Watership Down (Watership Down, #1)",Richard Adams,0.4578
+Content-Based TF-IDF,5,1,768,Shutter Island,Dennis Lehane,0.4668
+Content-Based TF-IDF,5,2,5313,A Simple Plan,Scott B. Smith,0.4648
+Content-Based TF-IDF,5,3,1176,Mystic River,Dennis Lehane,0.4641
+Content-Based TF-IDF,5,4,6213,Disclaimer,Renée Knight,0.4609
+Content-Based TF-IDF,5,5,3619,"Triptych (Will Trent, #1)",Karin Slaughter,0.4543
+Content-Based TF-IDF,5,6,9396,The Wicked Girls,Alex Marwood,0.4533
+Content-Based TF-IDF,5,7,243,Misery,Stephen King,0.4515
+Content-Based TF-IDF,5,8,6826,"Moonlight Mile (Kenzie & Gennaro,#6)",Dennis Lehane,0.4464
+Content-Based TF-IDF,5,9,8858,"The Mermaids Singing (Tony Hill & Carol Jordan, #1)",Val McDermid,0.4448
+Content-Based TF-IDF,5,10,7871,Second Life,S.J. Watson,0.4362
+Content-Based TF-IDF,6,1,2250,The Life and Times of the Thunderbolt Kid,Bill Bryson,0.4124
+Content-Based TF-IDF,6,2,1460,In a Sunburned Country,Bill Bryson,0.403
+Content-Based TF-IDF,6,3,316,A Walk in the Woods,Bill Bryson,0.3998
+Content-Based TF-IDF,6,4,6450,The Road to Little Dribbling: Adventures of an American in Britain,Bill Bryson,0.3908
+Content-Based TF-IDF,6,5,6094,Ghost Boy,"Martin Pistorius, Megan Lloyd Davies",0.3693
+Content-Based TF-IDF,6,6,9887,My Lobotomy,"Howard Dully, Charles Fleming",0.3689
+Content-Based TF-IDF,6,7,7049,Lab Girl,Hope Jahren,0.3647
+Content-Based TF-IDF,6,8,9286,"Do No Harm: Stories of Life, Death and Brain Surgery",Henry Marsh,0.3473
+Content-Based TF-IDF,6,9,7953,Sleepwalk With Me and Other Painfully True Stories,Mike Birbiglia,0.3448
+Content-Based TF-IDF,6,10,7770,Tales of a Female Nomad: Living at Large in the World,Rita Golden Gelman,0.3318
+Content-Based TF-IDF,7,1,1729,Seveneves,Neal Stephenson,0.429
+Content-Based TF-IDF,7,2,3243,The Stars My Destination,"Alfred Bester, Neil Gaiman",0.4095
+Content-Based TF-IDF,7,3,1519,"The Diamond Age: or, A Young Lady's Illustrated Primer",Neal Stephenson,0.4057
+Content-Based TF-IDF,7,4,6653,"Elric of Melniboné (Elric, #1)",Michael Moorcock,0.3991
+Content-Based TF-IDF,7,5,6924,The Shadow of the Torturer (The Book of the New Sun #1),Gene Wolfe,0.3929
+Content-Based TF-IDF,7,6,9398,Stand on Zanzibar,John Brunner,0.3826
+Content-Based TF-IDF,7,7,5254,Replay,Ken Grimwood,0.3798
+Content-Based TF-IDF,7,8,1179,The Moon is a Harsh Mistress,Robert A. Heinlein,0.3795
+Content-Based TF-IDF,7,9,9313,More Than Human,Theodore Sturgeon,0.3784
+Content-Based TF-IDF,7,10,3397,The Chrysalids,John Wyndham,0.374
+Content-Based TF-IDF,8,1,1073,Vanity Fair,"William Makepeace Thackeray, John Carey",0.5595
+Content-Based TF-IDF,8,2,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.5337
+Content-Based TF-IDF,8,3,961,Middlemarch,"George Eliot, Michel Faber",0.508
+Content-Based TF-IDF,8,4,2499,Villette,"Charlotte Brontë, A.S. Byatt, Μαρία Λαϊνά, Ignes Sodre",0.4995
+Content-Based TF-IDF,8,5,1681,Lady Chatterley's Lover,"D.H. Lawrence, Doris Lessing, Chester Brown",0.4832
+Content-Based TF-IDF,8,6,485,The Brothers Karamazov,"Fyodor Dostoyevsky, Richard Pevear, Larissa Volokhonsky",0.4831
+Content-Based TF-IDF,8,7,1605,Ivanhoe,Walter Scott,0.483
+Content-Based TF-IDF,8,8,6909,"The Forsyte Saga (The Forsyte Chronicles, #1-3)",John Galsworthy,0.4818
+Content-Based TF-IDF,8,9,718,The Sound and the Fury,William Faulkner,0.4753
+Content-Based TF-IDF,8,10,257,Alice in Wonderland,"Jane Carruth, Lewis Carroll, Rene Cloke",0.4734
+Content-Based TF-IDF,9,1,1566,Ethan Frome,Edith Wharton,0.4523
+Content-Based TF-IDF,9,2,257,Alice in Wonderland,"Jane Carruth, Lewis Carroll, Rene Cloke",0.4513
+Content-Based TF-IDF,9,3,1073,Vanity Fair,"William Makepeace Thackeray, John Carey",0.4507
+Content-Based TF-IDF,9,4,3519,The Razor's Edge,W. Somerset Maugham,0.4419
+Content-Based TF-IDF,9,5,887,As I Lay Dying,William Faulkner,0.4375
+Content-Based TF-IDF,9,6,6104,Daisy Miller,Henry James,0.4346
+Content-Based TF-IDF,9,7,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.4322
+Content-Based TF-IDF,9,8,782,The Awakening,Kate Chopin,0.4316
+Content-Based TF-IDF,9,9,5704,To Have and Have Not,Ernest Hemingway,0.43
+Content-Based TF-IDF,9,10,354,Beloved,Toni Morrison,0.4096
+Content-Based TF-IDF,10,1,354,Beloved,Toni Morrison,0.3816
+Content-Based TF-IDF,10,2,2775,A Constellation of Vital Phenomena,Anthony Marra,0.379
+Content-Based TF-IDF,10,3,1434,The Last of the Mohicans (The Leatherstocking Tales #2),James Fenimore Cooper,0.3753
+Content-Based TF-IDF,10,4,32,Of Mice and Men,John Steinbeck,0.3695
+Content-Based TF-IDF,10,5,9506,The Children's Book,A.S. Byatt,0.3692
+Content-Based TF-IDF,10,6,6909,"The Forsyte Saga (The Forsyte Chronicles, #1-3)",John Galsworthy,0.3657
+Content-Based TF-IDF,10,7,961,Middlemarch,"George Eliot, Michel Faber",0.3642
+Content-Based TF-IDF,10,8,1509,The House of Mirth,"Edith Wharton, Nina Bawden",0.3607
+Content-Based TF-IDF,10,9,6675,Surfacing,Margaret Atwood,0.3595
+Content-Based TF-IDF,10,10,1739,The Bonfire of the Vanities,Tom Wolfe,0.3558
+Content-Based TF-IDF,11,1,354,Beloved,Toni Morrison,0.3648
+Content-Based TF-IDF,11,2,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.3539
+Content-Based TF-IDF,11,3,387,The Crucible,"Arthur Miller, Christopher Bigsby",0.3471
+Content-Based TF-IDF,11,4,131,The Grapes of Wrath,John Steinbeck,0.346
+Content-Based TF-IDF,11,5,6909,"The Forsyte Saga (The Forsyte Chronicles, #1-3)",John Galsworthy,0.3326
+Content-Based TF-IDF,11,6,669,The House of the Spirits,"Isabel Allende, Magda Bogin",0.3286
+Content-Based TF-IDF,11,7,32,Of Mice and Men,John Steinbeck,0.3276
+Content-Based TF-IDF,11,8,9506,The Children's Book,A.S. Byatt,0.3273
+Content-Based TF-IDF,11,9,1073,Vanity Fair,"William Makepeace Thackeray, John Carey",0.3248
+Content-Based TF-IDF,11,10,782,The Awakening,Kate Chopin,0.3193
+Content-Based TF-IDF,12,1,1358,"One Shot (Jack Reacher, #9)",Lee Child,0.4143
+Content-Based TF-IDF,12,2,1424,"Die Trying (Jack Reacher, #2)",Lee Child,0.4108
+Content-Based TF-IDF,12,3,1838,"Worth Dying For (Jack Reacher, #15)",Lee Child,0.4091
+Content-Based TF-IDF,12,4,4875,Night School,"Lee Child, Dick Hill",0.408
+Content-Based TF-IDF,12,5,2245,"The Enemy (Jack Reacher, #8)",Lee Child,0.4076
+Content-Based TF-IDF,12,6,2525,"A Wanted Man (Jack Reacher, #17)","Lee Child, Dick Hill",0.4072
+Content-Based TF-IDF,12,7,1617,"Without Fail (Jack Reacher, #6)","Lee Child, Dick Hill",0.4066
+Content-Based TF-IDF,12,8,2768,"Personal (Jack Reacher, #19)",Lee Child,0.4054
+Content-Based TF-IDF,12,9,2135,"Bad Luck and Trouble (Jack Reacher, #11)",Lee Child,0.4022
+Content-Based TF-IDF,12,10,2522,"The Hard Way (Jack Reacher, #10)",Lee Child,0.402
+Content-Based TF-IDF,13,1,2775,A Constellation of Vital Phenomena,Anthony Marra,0.4314
+Content-Based TF-IDF,13,2,5595,The Lifeboat,Charlotte Rogan,0.3977
+Content-Based TF-IDF,13,3,9830,Broken for You,Stephanie Kallos,0.3946
+Content-Based TF-IDF,13,4,1644,Peace Like a River,Leif Enger,0.3803
+Content-Based TF-IDF,13,5,7599,The Madonnas of Leningrad,Debra Dean,0.3791
+Content-Based TF-IDF,13,6,1912,Euphoria,Lily King,0.3734
+Content-Based TF-IDF,13,7,3021,The Space Between Us,Thrity Umrigar,0.365
+Content-Based TF-IDF,13,8,2630,American Wife,Curtis Sittenfeld,0.3613
+Content-Based TF-IDF,13,9,3134,The Orchardist,Amanda Coplin,0.3518
+Content-Based TF-IDF,13,10,1744,"The Redbreast (Harry Hole, #3)","Jo Nesbø, Don Bartlett",0.3491
+Content-Based TF-IDF,14,1,2151,Saga #1,"Brian K. Vaughan, Fiona Staples",0.492
+Content-Based TF-IDF,14,2,2244,"Saga, Vol. 2 (Saga, #2)","Brian K. Vaughan, Fiona Staples",0.4701
+Content-Based TF-IDF,14,3,9037,Y: The Last Man - The Deluxe Edition Book One,"Brian K. Vaughan, Pia Guerra, José Marzán Jr., Pamela Rambo, Clem Robins, J.G. Jones",0.4688
+Content-Based TF-IDF,14,4,1029,"Saga, Vol. 1 (Saga, #1)","Brian K. Vaughan, Fiona Staples",0.4615
+Content-Based TF-IDF,14,5,2426,300,"Frank Miller, Lynn Varley",0.4582
+Content-Based TF-IDF,14,6,2767,"Saga, Vol. 3 (Saga, #3)","Brian K. Vaughan, Fiona Staples",0.4572
+Content-Based TF-IDF,14,7,5173,"Y: The Last Man, Vol. 4: Safeword (Y: The Last Man, #4)","Brian K. Vaughan, Pia Guerra, Goran Parlov, José Marzán Jr.",0.4538
+Content-Based TF-IDF,14,8,3191,"Saga, Vol. 4 (Saga, #4)","Brian K. Vaughan, Fiona Staples",0.4536
+Content-Based TF-IDF,14,9,6171,"American Vampire, Vol. 1","Scott Snyder, Stephen King, Rafael Albuquerque",0.4531
+Content-Based TF-IDF,14,10,365,V for Vendetta,"Alan Moore, David   Lloyd",0.4518
+Content-Based TF-IDF,15,1,32,Of Mice and Men,John Steinbeck,0.4019
+Content-Based TF-IDF,15,2,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.3908
+Content-Based TF-IDF,15,3,63,Wuthering Heights,"Emily Brontë, Richard J. Dunn",0.3825
+Content-Based TF-IDF,15,4,28,Lord of the Flies,William Golding,0.3607
+Content-Based TF-IDF,15,5,559,Tess of the D'Urbervilles,"Thomas Hardy, Tim Dolin, Margaret R. Higonnet",0.3532
+Content-Based TF-IDF,15,6,387,The Crucible,"Arthur Miller, Christopher Bigsby",0.3528
+Content-Based TF-IDF,15,7,301,Heart of Darkness,Joseph Conrad,0.3515
+Content-Based TF-IDF,15,8,3755,Bartleby the Scrivener,Herman Melville,0.3505
+Content-Based TF-IDF,15,9,205,"Interview with the Vampire (The Vampire Chronicles, #1)",Anne Rice,0.3502
+Content-Based TF-IDF,15,10,595,A Separate Peace,John Knowles,0.35
+Content-Based TF-IDF,16,1,130,The Old Man and the Sea,Ernest Hemingway,0.5296
+Content-Based TF-IDF,16,2,395,For Whom the Bell Tolls,Ernest Hemingway,0.4866
+Content-Based TF-IDF,16,3,264,The Sun Also Rises,Ernest Hemingway,0.468
+Content-Based TF-IDF,16,4,576,Candide,Voltaire,0.462
+Content-Based TF-IDF,16,5,6909,"The Forsyte Saga (The Forsyte Chronicles, #1-3)",John Galsworthy,0.458
+Content-Based TF-IDF,16,6,32,Of Mice and Men,John Steinbeck,0.452
+Content-Based TF-IDF,16,7,9995,"Billy Budd, Sailor",Herman Melville,0.442
+Content-Based TF-IDF,16,8,1509,The House of Mirth,"Edith Wharton, Nina Bawden",0.4418
+Content-Based TF-IDF,16,9,483,Franny and Zooey,J.D. Salinger,0.4368
+Content-Based TF-IDF,16,10,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.435
+Content-Based TF-IDF,17,1,1301,The Broker,John Grisham,0.5199
+Content-Based TF-IDF,17,2,1733,The Summons,John Grisham,0.5188
+Content-Based TF-IDF,17,3,2607,The Appeal,John Grisham,0.5085
+Content-Based TF-IDF,17,4,3976,The Whistler,John Grisham,0.5083
+Content-Based TF-IDF,17,5,1902,The Associate,John Grisham,0.4973
+Content-Based TF-IDF,17,6,2057,The Litigators,John Grisham,0.4973
+Content-Based TF-IDF,17,7,7868,The Firm,John Grisham,0.4964
+Content-Based TF-IDF,17,8,1543,The Racketeer,John Grisham,0.4952
+Content-Based TF-IDF,17,9,2212,The Confession,John Grisham,0.4945
+Content-Based TF-IDF,17,10,1407,The King of Torts,John Grisham,0.4939
+Content-Based TF-IDF,18,1,3600,Hocus Pocus,Kurt Vonnegut Jr.,0.705
+Content-Based TF-IDF,18,2,3133,Timequake,Kurt Vonnegut Jr.,0.678
+Content-Based TF-IDF,18,3,7921,2BR02B,Kurt Vonnegut Jr.,0.6606
+Content-Based TF-IDF,18,4,2098,"God Bless You, Mr. Rosewater",Kurt Vonnegut Jr.,0.6587
+Content-Based TF-IDF,18,5,1074,The Sirens of Titan,Kurt Vonnegut Jr.,0.649
+Content-Based TF-IDF,18,6,3068,"Slapstick, or Lonesome No More!",Kurt Vonnegut Jr.,0.6132
+Content-Based TF-IDF,18,7,4517,Deadeye Dick,Kurt Vonnegut Jr.,0.6016
+Content-Based TF-IDF,18,8,1676,Galápagos,Kurt Vonnegut Jr.,0.5503
+Content-Based TF-IDF,18,9,2975,Kurt Vonnegut's Cat's Cradle (Modern Critical Interpretations),"Harold Bloom, Terry Southern, David H. Goldsmith, James Lundquist, Lawrence R. Broer, Peter J. Reed, Loree Rackstraw, William S. Doxey, Jerome Klinkowitz, Richard Giannone, John L. Simons, Leonard Mustazza, Zoltan Ab di-Nagy, Peter Freese, Wendy B. Faris",0.4558
+Content-Based TF-IDF,18,10,3755,Bartleby the Scrivener,Herman Melville,0.3457
+Content-Based TF-IDF,19,1,6909,"The Forsyte Saga (The Forsyte Chronicles, #1-3)",John Galsworthy,0.5157
+Content-Based TF-IDF,19,2,576,Candide,Voltaire,0.4829
+Content-Based TF-IDF,19,3,162,The Stranger,"Albert Camus, Matthew    Ward",0.4572
+Content-Based TF-IDF,19,4,8682,Thérèse Raquin,"Émile Zola, Robin Buss",0.4559
+Content-Based TF-IDF,19,5,3379,Père Goriot,Honoré de Balzac,0.4477
+Content-Based TF-IDF,19,6,32,Of Mice and Men,John Steinbeck,0.4474
+Content-Based TF-IDF,19,7,9995,"Billy Budd, Sailor",Herman Melville,0.4456
+Content-Based TF-IDF,19,8,1887,Cyrano de Bergerac,"Edmond Rostand, Eteel Lawson, Lowell Bair",0.4423
+Content-Based TF-IDF,19,9,6633,Babbitt,Sinclair Lewis,0.4406
+Content-Based TF-IDF,19,10,413,The Three Musketeers,Alexandre Dumas,0.4399
+Content-Based TF-IDF,20,1,5642,Swimsuit,"James Patterson, Maxine Paetro",0.7512
+Content-Based TF-IDF,20,2,4813,Lifeguard,"James Patterson, Andrew Gross",0.7495
+Content-Based TF-IDF,20,3,6728,The Jester,"James Patterson, Andrew Gross",0.747
+Content-Based TF-IDF,20,4,4382,The Murder House,"James Patterson, David Ellis",0.7296
+Content-Based TF-IDF,20,5,4986,Sail,"James Patterson, Howard Roughan",0.7268
+Content-Based TF-IDF,20,6,5501,The Postcard Killers,"James Patterson, Liza Marklund",0.7244
+Content-Based TF-IDF,20,7,3823,Now You See Her,"James Patterson, Michael Ledwidge",0.7081
+Content-Based TF-IDF,20,8,1841,Sundays at Tiffany's,"James Patterson, Gabrielle Charbonnet",0.7047
+Content-Based TF-IDF,20,9,7719,Mistress,"James Patterson, David Ellis",0.7017
+Content-Based TF-IDF,20,10,9057,Don't Blink,"James Patterson, Howard Roughan",0.6812
+Content-Based TF-IDF,21,1,24,"Harry Potter and the Goblet of Fire (Harry Potter, #4)","J.K. Rowling, Mary GrandPré",0.6239
+Content-Based TF-IDF,21,2,25,"Harry Potter and the Deathly Hallows (Harry Potter, #7)","J.K. Rowling, Mary GrandPré",0.6132
+Content-Based TF-IDF,21,3,6141,"Harry Potter and the Order of the Phoenix (Harry Potter, #5, Part 1)",J.K. Rowling,0.6084
+Content-Based TF-IDF,21,4,2101,"The Harry Potter Collection 1-4 (Harry Potter, #1-4)","J.K. Rowling, Mary GrandPré",0.597
+Content-Based TF-IDF,21,5,3275,"Harry Potter Boxed Set, Books 1-5 (Harry Potter, #1-5)","J.K. Rowling, Mary GrandPré",0.5772
+Content-Based TF-IDF,21,6,422,"Harry Potter Boxset (Harry Potter, #1-7)",J.K. Rowling,0.5677
+Content-Based TF-IDF,21,7,3753,"Harry Potter Collection (Harry Potter, #1-6)",J.K. Rowling,0.5614
+Content-Based TF-IDF,21,8,279,"Harry Potter and the Cursed Child - Parts One and Two (Harry Potter, #8)","John Tiffany, Jack Thorne, J.K. Rowling",0.5168
+Content-Based TF-IDF,21,9,9048,Harry Potter Schoolbooks Box Set: Two Classic Books from the Library of Hogwarts School of Witchcraft and Wizardry,J.K. Rowling,0.5104
+Content-Based TF-IDF,21,10,1286,Quidditch Through the Ages,"Kennilworthy Whisp, J.K. Rowling",0.4797
+Content-Based TF-IDF,22,1,675,Firestarter,Stephen King,0.6619
+Content-Based TF-IDF,22,2,1139,The Tommyknockers,Stephen King,0.6567
+Content-Based TF-IDF,22,3,818,Dreamcatcher,"Stephen King, William Olivier Desmond",0.6524
+Content-Based TF-IDF,22,4,553,Needful Things,Stephen King,0.6502
+Content-Based TF-IDF,22,5,915,Insomnia,"Stephen King, Bettina Blanch Tyroller",0.6408
+Content-Based TF-IDF,22,6,305,Pet Sematary,Stephen King,0.6382
+Content-Based TF-IDF,22,7,670,The Dead Zone,Stephen King,0.6302
+Content-Based TF-IDF,22,8,1347,Revival,Stephen King,0.6259
+Content-Based TF-IDF,22,9,967,The Dark Half,Stephen King,0.6249
+Content-Based TF-IDF,22,10,6323,Apt Pupil,Stephen King,0.6172
+Content-Based TF-IDF,23,1,6621,Descent,Tim Johnston,0.3438
+Content-Based TF-IDF,23,2,4725,My Beloved World,Sonia Sotomayor,0.3349
+Content-Based TF-IDF,23,3,417,The Thirteenth Tale,Diane Setterfield,0.3223
+Content-Based TF-IDF,23,4,3905,The Middle Place,Kelly Corrigan,0.3186
+Content-Based TF-IDF,23,5,3568,A Girl Named Zippy,Haven Kimmel,0.3078
+Content-Based TF-IDF,23,6,6921,Funny in Farsi: A Memoir of Growing Up Iranian in America,Firoozeh Dumas,0.3055
+Content-Based TF-IDF,23,7,9659,Daughter,Jane Shemilt,0.3022
+Content-Based TF-IDF,23,8,3561,The Tender Bar,J.R. Moehringer,0.3021
+Content-Based TF-IDF,23,9,2777,The End of Your Life Book Club,Will Schwalbe,0.3014
+Content-Based TF-IDF,23,10,5595,The Lifeboat,Charlotte Rogan,0.3005
+Content-Based TF-IDF,24,1,646,The Canterbury Tales,"Geoffrey Chaucer, Nevill Coghill",0.4598
+Content-Based TF-IDF,24,2,130,The Old Man and the Sea,Ernest Hemingway,0.4582
+Content-Based TF-IDF,24,3,387,The Crucible,"Arthur Miller, Christopher Bigsby",0.4569
+Content-Based TF-IDF,24,4,1566,Ethan Frome,Edith Wharton,0.4481
+Content-Based TF-IDF,24,5,887,As I Lay Dying,William Faulkner,0.4446
+Content-Based TF-IDF,24,6,1094,My Ántonia,Willa Cather,0.444
+Content-Based TF-IDF,24,7,1073,Vanity Fair,"William Makepeace Thackeray, John Carey",0.4421
+Content-Based TF-IDF,24,8,782,The Awakening,Kate Chopin,0.4401
+Content-Based TF-IDF,24,9,131,The Grapes of Wrath,John Steinbeck,0.4361
+Content-Based TF-IDF,24,10,1509,The House of Mirth,"Edith Wharton, Nina Bawden",0.4342
+Content-Based TF-IDF,25,1,6909,"The Forsyte Saga (The Forsyte Chronicles, #1-3)",John Galsworthy,0.453
+Content-Based TF-IDF,25,2,8878,No One Writes to the Colonel and Other Stories,"Gabriel García Márquez, J.S. Bernstein",0.4451
+Content-Based TF-IDF,25,3,1509,The House of Mirth,"Edith Wharton, Nina Bawden",0.4441
+Content-Based TF-IDF,25,4,9995,"Billy Budd, Sailor",Herman Melville,0.4409
+Content-Based TF-IDF,25,5,2337,The New York Trilogy,"Paul Auster, Art Spiegelman",0.4344
+Content-Based TF-IDF,25,6,483,Franny and Zooey,J.D. Salinger,0.4156
+Content-Based TF-IDF,25,7,2366,Metamorphoses,"Ovid, David Raeburn, Denis Feeney",0.4142
+Content-Based TF-IDF,25,8,7008,Pastoralia,George Saunders,0.4136
+Content-Based TF-IDF,25,9,9623,"Look Homeward, Angel",Thomas Wolfe,0.4106
+Content-Based TF-IDF,25,10,6633,Babbitt,Sinclair Lewis,0.4071
